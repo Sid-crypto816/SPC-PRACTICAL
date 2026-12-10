@@ -1,18 +1,3 @@
-CHITKARA UNIVERSITY
-School of Engineering and Technology
-Department of Computer Science and Engineering
-
-STRUCTURED PROGRAMMING CONCEPTS
-Course Code: 26CSE0105
-Batch: 2026
-
-STUDENT DETAILS
-Name: Sidharth
-Roll No.: 2610990196
-Programme: BE Computer Science & Engineering
-Group: G13
-Semester: 1st
-Faculty: Dr. Arjun Puri
 
 ============================================================================
 EXPERIMENT NO. 10
